@@ -1,0 +1,32 @@
+{
+  "id": "gemini_chan",
+  "code": "10",
+  "name": "Gemini 娘",
+  "enName": "Gemini-chan",
+  "brand": "Google Gemini",
+  "archetype": "side_chibi_64",
+  "perspective": "side2",
+  "cellSize": 64,
+  "recommendedFps": {
+    "walk": 5.55,
+    "idle": 4.5
+  },
+  "palette": {
+    "hairBase": "#7A8CE8",
+    "hairTip": "#D89CF0",
+    "outfitNavy": "#23254D",
+    "accentGold": "#F2C45A",
+    "eyeLeftCrimson": "#D92B5B",
+    "eyeRightGold": "#F2B830",
+    "outline": "#000000"
+  },
+  "attribution": {
+    "originalAuthor": "ZipZipPipe（胖次狐）",
+    "originalAuthorUrl": "https://space.bilibili.com/4168597",
+    "sheetProject": "lmy414/ai-chan-sheets",
+    "sheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98",
+    "workflowProject": "cayden970207/nb3-pixel-character-craft",
+    "workflowUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "license": "CC BY-NC-SA 4.0"
+  }
+}

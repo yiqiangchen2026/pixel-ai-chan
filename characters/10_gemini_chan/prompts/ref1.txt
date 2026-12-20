@@ -1,0 +1,16 @@
+# Gemini-chan ref1 (side_chibi_64 / side2, 1:1 1K)
+
+References:
+- Character sheet: lmy414/ai-chan-sheets -> 设定图/10_Gemini娘/便于查看/横版完整设定图_01_三视图_查看用.jpg
+- Mannequin pose: mannequins/side_chibi_64/side2/cards/ref_pose_idle_R.png
+- Style reference: nb3-pixel-character-craft -> samples/side2/showcase_side2_trio.png
+
+Prompt:
+Generate a 1:1 (1K) crisp 2D side-scroller chibi pixel-art character sprite (ref1) for Gemini-chan facing RIGHT on a 100% flat solid pure magenta (#FF00FF) background.
+- ~1.8-head super-deformed side_chibi_64 proportions matching ref_pose_idle_R.png (~54-58 virtual pixel blocks tall inside a 64x64 grid, huge wide head ~50% height, slim body, chubby rounded hands, flat horizontal shoes).
+- MapleStory-style pixel craft: crisp 1px pure solid black (#000000) outer outline, glossy horizontal hair highlight band, porcelain skin with rosy cheeks, tiny 1-2px neutral closed dot mouth.
+- Hair: voluminous fluffy wavy lavender-blue hair fading into soft pastel lilac-pink tips, curled ahoge on top, small side buns, dark headband, glowing pale-blue/silver 4-pointed concave star hair ornament.
+- Cat ears (lavender-blue outer, soft pastel pink inner) and fluffy lavender-blue-to-lilac cat tail.
+- Heterochromia eyes with white specular catchlights: viewer's left eye ruby red (#D92B5B), viewer's right eye warm gold (#F2B830).
+- Outfit: deep navy crop top with 4-pointed star chest emblem, violet-gold waist sash, white-and-navy wide sleeves with gold trim, deep navy pleated shorts over white frilly petticoat, thigh strap on viewer's left thigh, white slouchy socks, deep purple platform shoes with iridescent soles.
+- ZERO pure #FF00FF on the character, ZERO anti-aliasing, ZERO blur, ZERO drop shadow, ZERO floating background stars.

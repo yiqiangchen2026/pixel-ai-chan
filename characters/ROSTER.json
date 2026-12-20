@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "defaultArchetype": "side_chibi_64",
+  "defaultPerspective": "side2",
+  "cellSize": 64,
+  "characters": [
+    {
+      "id": "gemini_chan",
+      "code": "10",
+      "dir": "characters/10_gemini_chan",
+      "name": "Gemini 娘",
+      "enName": "Gemini-chan",
+      "brand": "Google Gemini",
+      "tagline": "四角星猫耳 · 紫蓝粉紫渐变长卷发 · 红金异色瞳",
+      "originalAuthor": "ZipZipPipe（胖次狐）",
+      "originalAuthorUrl": "https://space.bilibili.com/4168597",
+      "upstreamSheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98",
+      "license": "CC BY-NC-SA 4.0",
+      "archetype": "side_chibi_64",
+      "perspective": "side2",
+      "animations": {
+        "idle": {
+          "sheet": "sprites/gemini_chan_idle_side2.png",
+          "meta": "sprites/gemini_chan_idle_side2.meta.json",
+          "previewGif": "sprites/gemini_chan_idle_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 220
+        },
+        "walk": {
+          "sheet": "sprites/gemini_chan_walk_side2.png",
+          "meta": "sprites/gemini_chan_walk_side2.meta.json",
+          "previewGif": "sprites/gemini_chan_walk_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 180
+        }
+      }
+    }
+  ]
+}

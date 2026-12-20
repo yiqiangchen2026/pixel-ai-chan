@@ -1,0 +1,12 @@
+# Gemini-chan Walk 1x4 (side_chibi_64 / side2, 16:9 2K)
+
+References:
+- Image 1: characters/10_gemini_chan/raw/gemini_chan_ref1.jpg
+- Image 2: mannequins/side_chibi_64/side2/cards/ref2_walk_R_1x4.png
+
+Template: nb3-pixel-character-craft Template S2 (side2 1x4 Walk)
+- Symmetric 1px walk bounce: F1 & F3 UP (+1px), F2 & F4 DOWN (-1px).
+- Zero hair shimmer lock: pixel-identical head, heterochromia eyes (left ruby / right gold), cat ears, ahoge, 4-pointed star ornament, hair highlight band.
+- Protruding chubby rounded hands visible outside hair/sleeves on F1 & F3.
+- Fluffy lavender-blue-to-lilac cat tail gently bobbing behind hip with clean #FF00FF separation between all 4 frames.
+- 192x108 virtual pixel grid, 1px pure black (#000000) outer outline, flat #FF00FF background.

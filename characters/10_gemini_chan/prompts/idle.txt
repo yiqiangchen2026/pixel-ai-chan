@@ -1,0 +1,10 @@
+# Gemini-chan Idle 1x4 (side_chibi_64 / side2, 16:9 2K)
+
+References:
+- Image 1: characters/10_gemini_chan/raw/gemini_chan_ref1.jpg
+- Image 2: mannequins/side_chibi_64/side2/cards/ref2_idle_R_1x4.png
+
+Template: nb3-pixel-character-craft Template S2 (side2 1x4 Idle)
+- Both shoes firmly planted on the same ground plane across all 4 frames; subtle 1px breathing settle matching ref2_idle_R_1x4.png + gentle 1-2px cat tail sway.
+- Zero hair shimmer lock: pixel-identical head, heterochromia eyes (left ruby / right gold), cat ears, ahoge, 4-pointed star ornament, hair highlight band.
+- 192x108 virtual pixel grid, 1px pure black (#000000) outer outline, flat #FF00FF background.

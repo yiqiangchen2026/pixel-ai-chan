@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pixel-ai-chan · 像素 AI 娘精灵预览器</title>
+  <style>
+    :root {
+      --bg: #11131c;
+      --panel: #191d2b;
+      --border: #2a3047;
+      --text: #eef1f8;
+      --muted: #9aa3bd;
+      --accent: #8b7cf6;
+      --accent-2: #58c4f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 16px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+    header .sub {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 20px;
+      padding: 20px 24px;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    @media (max-width: 820px) {
+      main { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .section-title {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 10px 0;
+    }
+    .char-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .char-btn {
+      width: 100%;
+      text-align: left;
+      background: #141825;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .char-btn:hover { border-color: var(--accent); }
+    .char-btn.active {
+      border-color: var(--accent);
+      background: rgba(139, 124, 246, 0.16);
+    }
+    .char-btn .name { font-weight: 600; font-size: 14px; }
+    .char-btn .meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    button.ctrl {
+      background: #141825;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 7px;
+      padding: 6px 10px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button.ctrl.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    label.ctrl-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      gap: 8px;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+    .stage-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .stage {
+      position: relative;
+      height: 360px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image:
+        linear-gradient(45deg, #1b2030 25%, transparent 25%),
+        linear-gradient(-45deg, #1b2030 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #1b2030 75%),
+        linear-gradient(-45deg, transparent 75%, #1b2030 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+      background-color: #151926;
+    }
+    .stage.light {
+      background-image:
+        linear-gradient(45deg, #e7e4dc 25%, transparent 25%),
+        linear-gradient(-45deg, #e7e4dc 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e7e4dc 75%),
+        linear-gradient(-45deg, transparent 75%, #e7e4dc 75%);
+      background-color: #f4f1ea;
+    }
+    .stage.pet-mode {
+      align-items: flex-end;
+      padding-bottom: 24px;
+    }
+    .ground-line {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 24px;
+      height: 2px;
+      background: rgba(139, 124, 246, 0.35);
+      display: none;
+    }
+    .stage.pet-mode .ground-line { display: block; }
+    canvas {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+    .sheet-preview {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sheet-box {
+      padding: 12px;
+      border-radius: 8px;
+      background: #141825;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+    }
+    .sheet-box img {
+      image-rendering: pixelated;
+      display: block;
+      max-width: 100%;
+    }
+    .attribution {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .attribution a { color: var(--accent-2); text-decoration: none; }
+    .attribution a:hover { text-decoration: underline; }
+    .status {
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>pixel-ai-chan · 像素 AI 娘精灵预览器</h1>
+      <div class="sub">统一规格：64×64 side_chibi_64 (side2 左右 2 方向 · 整数倍无损像素缩放)</div>
+    </div>
+    <div class="sub">MIT Viewer · Assets CC BY-NC-SA 4.0</div>
+  </header>
+
+  <main>
+    <aside class="card">
+      <div class="section-title">角色列表 (ROSTER)</div>
+      <div id="charList" class="char-list"></div>
+
+      <div class="section-title">动画与方向</div>
+      <div class="controls">
+        <div id="animButtons" class="row"></div>
+        <div class="row">
+          <button class="ctrl active" data-dir="0">朝右 (R)</button>
+          <button class="ctrl" data-dir="1">朝左 (L)</button>
+          <button class="ctrl" id="petModeBtn">🐾 宠物巡游</button>
+        </div>
+
+        <div class="section-title" style="margin-top:6px;">缩放与背景</div>
+        <div class="row">
+          <button class="ctrl" data-scale="2">2×</button>
+          <button class="ctrl active" data-scale="4">4×</button>
+          <button class="ctrl" data-scale="5">5×</button>
+          <button class="ctrl" id="bgToggleBtn">浅色底</button>
+        </div>
+
+        <label class="ctrl-label">
+          <span>帧间隔</span>
+          <span id="msLabel">180 ms</span>
+        </label>
+        <input type="range" id="msSlider" min="80" max="400" step="10" value="180" />
+
+        <div class="row">
+          <button class="ctrl" id="playPauseBtn">暂停</button>
+          <button class="ctrl" id="stepBtn">下一帧</button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="stage-wrap">
+      <div class="card">
+        <div id="stage" class="stage">
+          <div class="ground-line"></div>
+          <canvas id="spriteCanvas" width="256" height="256"></canvas>
+        </div>
+        <div class="status" style="margin-top:10px;">
+          <span id="statusInfo">加载中...</span>
+          <span id="frameInfo">Frame 1 / 4</span>
+        </div>
+      </div>
+
+      <div class="card sheet-preview">
+        <div class="section-title">原始 Sprite Sheet（256×128 · 上行朝右 / 下行朝左）</div>
+        <div class="sheet-box">
+          <img id="sheetImg" alt="Sprite Sheet" />
+        </div>
+        <div id="attrBox" class="attribution"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const state = {
+      roster: null,
+      charIndex: 0,
+      animKey: "walk",
+      dirRow: 0,
+      scale: 4,
+      playing: true,
+      petMode: false,
+      petX: 0,
+      petDir: 1,
+      frame: 0,
+      msPerFrame: 180,
+      img: null,
+      lastTime: 0,
+      acc: 0,
+    };
+
+    const canvas = document.getElementById("spriteCanvas");
+    const ctx = canvas.getContext("2d");
+    const stage = document.getElementById("stage");
+    const charListEl = document.getElementById("charList");
+    const animButtonsEl = document.getElementById("animButtons");
+    const sheetImgEl = document.getElementById("sheetImg");
+    const attrBoxEl = document.getElementById("attrBox");
+    const statusInfoEl = document.getElementById("statusInfo");
+    const frameInfoEl = document.getElementById("frameInfo");
+    const msSlider = document.getElementById("msSlider");
+    const msLabel = document.getElementById("msLabel");
+
+    async function init() {
+      const res = await fetch("../characters/ROSTER.json");
+      state.roster = await res.json();
+      renderCharList();
+      selectCharacter(0);
+      requestAnimationFrame(loop);
+    }
+
+    function renderCharList() {
+      charListEl.innerHTML = "";
+      state.roster.characters.forEach((ch, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "char-btn" + (idx === state.charIndex ? " active" : "");
+        btn.innerHTML = `<div class="name">${ch.code} · ${ch.name} (${ch.enName})</div><div class="meta">${ch.tagline}</div>`;
+        btn.onclick = () => selectCharacter(idx);
+        charListEl.appendChild(btn);
+      });
+    }
+
+    function selectCharacter(idx) {
+      state.charIndex = idx;
+      renderCharList();
+      const ch = state.roster.characters[idx];
+      const animKeys = Object.keys(ch.animations);
+      if (!ch.animations[state.animKey]) state.animKey = animKeys[0];
+
+      animButtonsEl.innerHTML = "";
+      animKeys.forEach((key) => {
+        const btn = document.createElement("button");
+        btn.className = "ctrl" + (key === state.animKey ? " active" : "");
+        btn.textContent = key.toUpperCase();
+        btn.onclick = () => selectAnim(key);
+        animButtonsEl.appendChild(btn);
+      });
+
+      attrBoxEl.innerHTML = `
+        <strong>${ch.name}</strong> · 原始设计：<a href="${ch.originalAuthorUrl}" target="_blank" rel="noreferrer">${ch.originalAuthor}</a> ·
+        上游设定图：<a href="${ch.upstreamSheetUrl}" target="_blank" rel="noreferrer">lmy414/ai-chan-sheets</a> ·
+        像素管线：<a href="https://github.com/cayden970207/nb3-pixel-character-craft" target="_blank" rel="noreferrer">nb3-pixel-character-craft</a> ·
+        许可：<strong>${ch.license}</strong>
+      `;
+      selectAnim(state.animKey);
+    }
+
+    function selectAnim(key) {
+      state.animKey = key;
+      const ch = state.roster.characters[state.charIndex];
+      const anim = ch.animations[key];
+      state.msPerFrame = anim.frameDurationMs || 180;
+      msSlider.value = state.msPerFrame;
+      msLabel.textContent = `${state.msPerFrame} ms`;
+      state.frame = 0;
+
+      Array.from(animButtonsEl.children).forEach((b) => {
+        b.classList.toggle("active", b.textContent.toLowerCase() === key);
+      });
+
+      const sheetUrl = `../${ch.dir}/${anim.sheet}`;
+      const img = new Image();
+      img.onload = () => {
+        state.img = img;
+        sheetImgEl.src = sheetUrl;
+        sheetImgEl.style.width = `${img.width * 2}px`;
+        statusInfoEl.textContent = `${ch.name} · ${key} · ${ch.archetype} (${ch.perspective}) · ${img.width}×${img.height}`;
+        draw();
+      };
+      img.src = sheetUrl;
+    }
+
+    function updateCanvasSize() {
+      const cell = state.roster ? state.roster.cellSize : 64;
+      canvas.width = cell * state.scale;
+      canvas.height = cell * state.scale;
+    }
+
+    function draw() {
+      if (!state.img) return;
+      updateCanvasSize();
+      const cell = state.roster.cellSize;
+      ctx.imageSmoothingEnabled = false;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const row = state.petMode ? (state.petDir > 0 ? 0 : 1) : state.dirRow;
+      ctx.drawImage(
+        state.img,
+        state.frame * cell,
+        row * cell,
+        cell,
+        cell,
+        0,
+        0,
+        canvas.width,
+        canvas.height
+      );
+      canvas.style.transform = state.petMode ? `translateX(${Math.round(state.petX)}px)` : "none";
+      const ch = state.roster.characters[state.charIndex];
+      const frames = ch.animations[state.animKey].frames || 4;
+      frameInfoEl.textContent = `Frame ${state.frame + 1} / ${frames} · ${row === 0 ? "Right" : "Left"}`;
+    }
+
+    function loop(ts) {
+      if (!state.lastTime) state.lastTime = ts;
+      const dt = ts - state.lastTime;
+      state.lastTime = ts;
+
+      if (state.playing && state.img) {
+        state.acc += dt;
+        const ch = state.roster.characters[state.charIndex];
+        const frames = ch.animations[state.animKey].frames || 4;
+        if (state.acc >= state.msPerFrame) {
+          state.acc %= state.msPerFrame;
+          state.frame = (state.frame + 1) % frames;
+        }
+        if (state.petMode && state.animKey === "walk") {
+          const maxOffset = Math.max(80, (stage.clientWidth - canvas.width) / 2 - 20);
+          state.petX += state.petDir * dt * 0.08;
+          if (state.petX > maxOffset) { state.petX = maxOffset; state.petDir = -1; }
+          if (state.petX < -maxOffset) { state.petX = -maxOffset; state.petDir = 1; }
+        }
+        draw();
+      }
+      requestAnimationFrame(loop);
+    }
+
+    document.querySelectorAll("[data-dir]").forEach((btn) => {
+      btn.onclick = () => {
+        state.petMode = false;
+        document.getElementById("petModeBtn").classList.remove("active");
+        stage.classList.remove("pet-mode");
+        state.dirRow = Number(btn.dataset.dir);
+        document.querySelectorAll("[data-dir]").forEach((b) => b.classList.toggle("active", b === btn));
+        draw();
+      };
+    });
+
+    document.querySelectorAll("[data-scale]").forEach((btn) => {
+      btn.onclick = () => {
+        state.scale = Number(btn.dataset.scale);
+        document.querySelectorAll("[data-scale]").forEach((b) => b.classList.toggle("active", b === btn));
+        draw();
+      };
+    });
+
+    document.getElementById("petModeBtn").onclick = (e) => {
+      state.petMode = !state.petMode;
+      e.target.classList.toggle("active", state.petMode);
+      stage.classList.toggle("pet-mode", state.petMode);
+      if (state.petMode) {
+        state.petX = 0;
+        if (state.roster.characters[state.charIndex].animations.walk) selectAnim("walk");
+      }
+      draw();
+    };
+
+    document.getElementById("bgToggleBtn").onclick = (e) => {
+      const light = stage.classList.toggle("light");
+      e.target.textContent = light ? "深色底" : "浅色底";
+    };
+
+    document.getElementById("playPauseBtn").onclick = (e) => {
+      state.playing = !state.playing;
+      e.target.textContent = state.playing ? "暂停" : "播放";
+    };
+
+    document.getElementById("stepBtn").onclick = () => {
+      state.playing = false;
+      document.getElementById("playPauseBtn").textContent = "播放";
+      const ch = state.roster.characters[state.charIndex];
+      const frames = ch.animations[state.animKey].frames || 4;
+      state.frame = (state.frame + 1) % frames;
+      draw();
+    };
+
+    msSlider.oninput = () => {
+      state.msPerFrame = Number(msSlider.value);
+      msLabel.textContent = `${state.msPerFrame} ms`;
+    };
+
+    init();
+  </script>
+</body>
+</html>
