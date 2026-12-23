@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "defaultArchetype": "side_chibi_64",
   "defaultPerspective": "side2",
   "cellSize": 64,
@@ -30,6 +30,68 @@
           "sheet": "sprites/gemini_chan_walk_side2.png",
           "meta": "sprites/gemini_chan_walk_side2.meta.json",
           "previewGif": "sprites/gemini_chan_walk_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 180
+        }
+      }
+    },
+    {
+      "id": "claude_chan",
+      "code": "11",
+      "dir": "characters/11_claude_chan",
+      "name": "Claude 娘",
+      "enName": "Claude-chan",
+      "brand": "Anthropic Claude",
+      "tagline": "赤橙长卷发 · 橙色菊花纹与黑蝴蝶结 · 琥珀金垂眼",
+      "originalAuthor": "ZipZipPipe（胖次狐）",
+      "originalAuthorUrl": "https://space.bilibili.com/4168597",
+      "upstreamSheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic",
+      "license": "CC BY-NC-SA 4.0",
+      "archetype": "side_chibi_64",
+      "perspective": "side2",
+      "animations": {
+        "idle": {
+          "sheet": "sprites/claude_chan_idle_side2.png",
+          "meta": "sprites/claude_chan_idle_side2.meta.json",
+          "previewGif": "sprites/claude_chan_idle_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 220
+        },
+        "walk": {
+          "sheet": "sprites/claude_chan_walk_side2.png",
+          "meta": "sprites/claude_chan_walk_side2.meta.json",
+          "previewGif": "sprites/claude_chan_walk_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 180
+        }
+      }
+    },
+    {
+      "id": "gpt_chan",
+      "code": "02",
+      "dir": "characters/02_gpt_chan",
+      "name": "GPT 娘",
+      "enName": "GPT-chan",
+      "brand": "OpenAI GPT",
+      "tagline": "白龙娘 · 纯白长卷发与白龙角龙翼 · 淡薰衣草紫瞳",
+      "originalAuthor": "ZipZipPipe（胖次狐）",
+      "originalAuthorUrl": "https://space.bilibili.com/4168597",
+      "upstreamSheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98",
+      "license": "CC BY-NC-SA 4.0",
+      "archetype": "side_chibi_64",
+      "perspective": "side2",
+      "animations": {
+        "idle": {
+          "sheet": "sprites/gpt_chan_idle_side2.png",
+          "meta": "sprites/gpt_chan_idle_side2.meta.json",
+          "previewGif": "sprites/gpt_chan_idle_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 220
+        },
+        "walk": {
+          "sheet": "sprites/gpt_chan_walk_side2.png",
+          "meta": "sprites/gpt_chan_walk_side2.meta.json",
+          "previewGif": "sprites/gpt_chan_walk_preview_4x.gif",
           "frames": 4,
           "frameDurationMs": 180
         }

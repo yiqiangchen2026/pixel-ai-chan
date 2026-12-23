@@ -1,0 +1,32 @@
+{
+  "id": "gpt_chan",
+  "code": "02",
+  "name": "GPT 娘",
+  "enName": "GPT-chan",
+  "brand": "OpenAI GPT",
+  "archetype": "side_chibi_64",
+  "perspective": "side2",
+  "cellSize": 64,
+  "recommendedFps": {
+    "walk": 5.55,
+    "idle": 4.5
+  },
+  "palette": {
+    "hairBase": "#F7F6FC",
+    "hairShadow": "#D8D4F0",
+    "wingLavender": "#C7BFE8",
+    "outfitWhite": "#FFFFFF",
+    "accentSilver": "#A9A6BE",
+    "eyeViolet": "#8F7EE0",
+    "outline": "#000000"
+  },
+  "attribution": {
+    "originalAuthor": "ZipZipPipe（胖次狐）",
+    "originalAuthorUrl": "https://space.bilibili.com/4168597",
+    "sheetProject": "lmy414/ai-chan-sheets",
+    "sheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98",
+    "workflowProject": "cayden970207/nb3-pixel-character-craft",
+    "workflowUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "license": "CC BY-NC-SA 4.0"
+  }
+}

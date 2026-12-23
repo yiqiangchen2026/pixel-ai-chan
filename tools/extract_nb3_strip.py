@@ -480,6 +480,10 @@ def extract_4_frames_auto_pitch(img_path, archetype, out_strip_path=None):
     gy = np.abs(np.diff(arr, axis=0)).mean(axis=(1, 2))
     step_x = _detect_native_period(gx, max(4.0, nom_x * 0.80), nom_x * 1.28, 201)
     step_y = _detect_native_period(gy, max(4.0, nom_y * 0.80), nom_y * 1.28, 201)
+    # Square-pixel guard (pixel-ai-chan enhancement): virtual pixel blocks are square; vertical pitch
+    # (step_y) is anchored by 4 aligned heads/eyes/feet, so snap outlier step_x to step_y if >8% apart.
+    if abs(step_x - step_y) / max(step_x, step_y) > 0.08:
+        step_x = step_y
 
     r0, g0, b0 = arr[..., 0], arr[..., 1], arr[..., 2]
     fg_raw = ~((r0 > 200) & (b0 > 200) & (g0 < 60))

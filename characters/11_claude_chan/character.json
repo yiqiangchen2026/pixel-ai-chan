@@ -1,0 +1,32 @@
+{
+  "id": "claude_chan",
+  "code": "11",
+  "name": "Claude 娘",
+  "enName": "Claude-chan",
+  "brand": "Anthropic Claude",
+  "archetype": "side_chibi_64",
+  "perspective": "side2",
+  "cellSize": 64,
+  "recommendedFps": {
+    "walk": 5.55,
+    "idle": 4.5
+  },
+  "palette": {
+    "hairBase": "#E86F2C",
+    "hairHighlight": "#F59342",
+    "outfitCream": "#FAF4E8",
+    "outfitBlack": "#242226",
+    "accentGold": "#E8B954",
+    "eyeAmber": "#D98A2B",
+    "outline": "#000000"
+  },
+  "attribution": {
+    "originalAuthor": "ZipZipPipe（胖次狐）",
+    "originalAuthorUrl": "https://space.bilibili.com/4168597",
+    "sheetProject": "lmy414/ai-chan-sheets",
+    "sheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic",
+    "workflowProject": "cayden970207/nb3-pixel-character-craft",
+    "workflowUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "license": "CC BY-NC-SA 4.0"
+  }
+}

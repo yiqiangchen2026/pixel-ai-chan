@@ -1,0 +1,106 @@
+{
+  "output": "/Users/yc/workspace/pixel-ai-chan/characters/02_gpt_chan/sprites/gpt_chan_idle_side2.png",
+  "perspective": "side2",
+  "archetype": "side_chibi_64",
+  "cellSize": [
+    64,
+    64
+  ],
+  "sheetSize": [
+    256,
+    128
+  ],
+  "cols": 4,
+  "rows": [
+    "R",
+    "L"
+  ],
+  "recommendedFps": 5.55,
+  "frameDurationMs": 180,
+  "canonicalDirsUsed": [
+    "R"
+  ],
+  "autoMirroredDirs": [
+    "L"
+  ],
+  "stabilized": false,
+  "lockHead": false,
+  "qc": {
+    "pass": true,
+    "totalClipFrames": 0,
+    "totalEmptyFrames": 0,
+    "floatingFootRows": [],
+    "maxBobSpanPx": 0,
+    "maxNeckShearPx": 0.0,
+    "maxHeadCxWobblePx": 0.0,
+    "maxHatTipWobblePx": 0.5,
+    "maxHeadPixelBoilPct": 22.73,
+    "hint": null,
+    "perRow": [
+      {
+        "frames": 4,
+        "emptyFrames": 0,
+        "clipFrames": 0,
+        "minH": 51,
+        "maxH": 51,
+        "bobSpanPx": 0,
+        "y0PerFrame": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "y1PerFrame": [
+          59,
+          59,
+          59,
+          59
+        ],
+        "footPlantF4toF5Px": null,
+        "footPlantF8toF1Px": null,
+        "floatingFootAlert": false,
+        "neckShearSpanPx": 0.0,
+        "minFootSpanPx": 12,
+        "maxFootSpanPx": 12,
+        "hatTipWobblePx": 0.5,
+        "headWidthJitterPx": 2,
+        "torsoCxWobblePx": 0.0,
+        "headPixelBoilPct": 22.73,
+        "dir": "R",
+        "headCxWobblePx": 0.0
+      },
+      {
+        "frames": 4,
+        "emptyFrames": 0,
+        "clipFrames": 0,
+        "minH": 51,
+        "maxH": 51,
+        "bobSpanPx": 0,
+        "y0PerFrame": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "y1PerFrame": [
+          59,
+          59,
+          59,
+          59
+        ],
+        "footPlantF4toF5Px": null,
+        "footPlantF8toF1Px": null,
+        "floatingFootAlert": false,
+        "neckShearSpanPx": 0.0,
+        "minFootSpanPx": 12,
+        "maxFootSpanPx": 12,
+        "hatTipWobblePx": 0.5,
+        "headWidthJitterPx": 2,
+        "torsoCxWobblePx": 0.0,
+        "headPixelBoilPct": 22.73,
+        "dir": "L",
+        "headCxWobblePx": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# GPT-chan ref1 (side_chibi_64 / side2, 1:1 1K)
+
+References:
+- Art Style Master: characters/10_gemini_chan/raw/gemini_chan_ref1.jpg
+- Mannequin pose: mannequins/side_chibi_64/side2/cards/ref_pose_idle_R.png
+- Character sheet: lmy414/ai-chan-sheets -> 设定图/02_GPT娘_白龙娘/便于查看/横版完整设定图_01_三视图_查看用.jpg
+
+Prompt:
+Generate a 1:1 (1K) crisp 2D side-scroller chibi pixel-art character sprite (ref1) for GPT-chan (White Dragon Girl) facing RIGHT on a 100% flat solid pure magenta (#FF00FF) background.
+- Match gemini_chan_ref1.jpg's exact pixel craftsmanship, 1px pure solid black (#000000) outer outline, ~1.8-head side_chibi_64 proportions, glossy horizontal hair highlight band, porcelain skin, and tiny 1-2px neutral closed dot mouth.
+- Hair & Dragon Features: pure snow-white long wavy hair shaded with cool pale ice-lavender, curled white ahoge, curved white ridged dragon horns, pointed elf ears with lavender crystal earring, white braided rose-knot hair ornament.
+- Compact pale lavender-white dragon wings neatly tucked behind shoulders and plump white scaled dragon tail curving behind hip (compact enough to fit cleanly in 64x64 cell).
+- Eyes: calm gentle pale lavender-violet glossy anime eyes with white specular catchlights.
+- Outfit: pure white high-collar off-shoulder dress with silver/lavender crystal trim, flowing detached white wide sleeves, white rose-knot waist ornaments with silver chain, high-slit ruffled white skirt showing legs with silver thigh ring and white dainty heeled shoes clearly visible.
+- Strictly pure white / cool pale ice-lavender / silver-grey palette; ZERO pure #FF00FF on the character.

@@ -1,0 +1,14 @@
+# Claude-chan ref1 (side_chibi_64 / side2, 1:1 1K)
+
+References:
+- Art Style Master: characters/10_gemini_chan/raw/gemini_chan_ref1.jpg
+- Mannequin pose: mannequins/side_chibi_64/side2/cards/ref_pose_idle_R.png
+- Character sheet: lmy414/ai-chan-sheets -> 设定图/11_Claude娘_Anthropic/便于查看/横版完整设定图_01_三视图_查看用.jpg
+
+Prompt:
+Generate a 1:1 (1K) crisp 2D side-scroller chibi pixel-art character sprite (ref1) for Claude-chan facing RIGHT on a 100% flat solid pure magenta (#FF00FF) background.
+- Match gemini_chan_ref1.jpg's exact pixel craftsmanship, 1px pure solid black (#000000) outer outline, ~1.8-head side_chibi_64 proportions, glossy horizontal hair highlight band, porcelain skin, and tiny 1-2px neutral closed dot mouth.
+- Hair: bright vibrant copper-orange long wavy hair with curled tips, side braid, orange chrysanthemum flower ornament with black ribbon bow and cream/gold tassels.
+- Eyes: calm warm amber-gold glossy anime eyes with white specular catchlights.
+- Outfit: cream-white Victorian high-collar blouse with black wide ribbon cravat and orange chrysanthemum brooch, cream-white short shoulder capelet with gold trim, puffy sleeves, black corset waist cincher with gold buttons and chain, layered cream-white pleated skirt with black side panels, burnt-orange front sash panel, black ribbon bows with orange flowers, cream-white lace-up short boots clearly visible below the hem.
+- Strictly orange / amber / cream-white / black / gold palette; ZERO pure #FF00FF on the character; ZERO props (no books/cups).
