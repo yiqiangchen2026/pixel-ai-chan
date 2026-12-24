@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="characters/10_gemini_chan/sprites/gemini_chan_walk_preview_4x.gif" width="144" height="144" alt="Gemini 娘像素行走预览" />
+  <img src="characters/10_gemini_chan/sprites/gemini_chan_walk_preview_4x.gif" width="128" height="128" alt="Gemini 娘像素行走预览" />
   &nbsp;&nbsp;
-  <img src="characters/11_claude_chan/sprites/claude_chan_walk_preview_4x.gif" width="144" height="144" alt="Claude 娘像素行走预览" />
+  <img src="characters/11_claude_chan/sprites/claude_chan_walk_preview_4x.gif" width="128" height="128" alt="Claude 娘像素行走预览" />
   &nbsp;&nbsp;
-  <img src="characters/02_gpt_chan/sprites/gpt_chan_walk_preview_4x.gif" width="144" height="144" alt="GPT 娘像素行走预览" />
+  <img src="characters/02_gpt_chan/sprites/gpt_chan_walk_preview_4x.gif" width="128" height="128" alt="GPT 娘像素行走预览" />
+  &nbsp;&nbsp;
+  <img src="characters/07_doubao_chan/sprites/doubao_chan_walk_preview_4x.gif" width="128" height="128" alt="豆包娘像素行走预览" />
 </p>
 
 <h1 align="center">pixel-ai-chan · 像素 AI 娘精灵资产库</h1>
@@ -40,6 +42,7 @@
 | `10` | **[Gemini 娘](characters/10_gemini_chan/)**（四角星猫耳） | <img src="characters/10_gemini_chan/sprites/gemini_chan_walk_preview_4x.gif" width="96" alt="Gemini 娘 Walk" /> | <img src="characters/10_gemini_chan/sprites/gemini_chan_idle_preview_4x.gif" width="96" alt="Gemini 娘 Idle" /> | `64×64` · `256×128` (R/L × 4f) | [ZipZipPipe](https://space.bilibili.com/4168597) | CC BY-NC-SA 4.0 |
 | `11` | **[Claude 娘](characters/11_claude_chan/)**（橘发与菊花纹） | <img src="characters/11_claude_chan/sprites/claude_chan_walk_preview_4x.gif" width="96" alt="Claude 娘 Walk" /> | <img src="characters/11_claude_chan/sprites/claude_chan_idle_preview_4x.gif" width="96" alt="Claude 娘 Idle" /> | `64×64` · `256×128` (R/L × 4f) | [ZipZipPipe](https://space.bilibili.com/4168597) | CC BY-NC-SA 4.0 |
 | `02` | **[GPT 娘](characters/02_gpt_chan/)**（白龙娘） | <img src="characters/02_gpt_chan/sprites/gpt_chan_walk_preview_4x.gif" width="96" alt="GPT 娘 Walk" /> | <img src="characters/02_gpt_chan/sprites/gpt_chan_idle_preview_4x.gif" width="96" alt="GPT 娘 Idle" /> | `64×64` · `256×128` (R/L × 4f) | [ZipZipPipe](https://space.bilibili.com/4168597) | CC BY-NC-SA 4.0 |
+| `07` | **[豆包娘](characters/07_doubao_chan/)**（豆包 Seed 娘 · 紫发高马尾） | <img src="characters/07_doubao_chan/sprites/doubao_chan_walk_preview_4x.gif" width="96" alt="豆包娘 Walk" /> | <img src="characters/07_doubao_chan/sprites/doubao_chan_idle_preview_4x.gif" width="96" alt="豆包娘 Idle" /> | `64×64` · `256×128` (R/L × 4f) | [ZipZipPipe](https://space.bilibili.com/4168597) | CC BY-NC-SA 4.0 |
 | `09` | Grok 娘（计划中） | — | — | `64×64` · `side2` | ZipZipPipe | CC BY-NC-SA 4.0 |
 
 ### Sprite Sheet 展示（4× 清晰放大 · 上行朝右 / 下行朝左）
@@ -49,6 +52,7 @@
 | **Gemini 娘** | ![Gemini 娘 Walk Sprite Sheet](characters/10_gemini_chan/sprites/gemini_chan_walk_showcase_4x.png) | ![Gemini 娘 Idle Sprite Sheet](characters/10_gemini_chan/sprites/gemini_chan_idle_showcase_4x.png) |
 | **Claude 娘** | ![Claude 娘 Walk Sprite Sheet](characters/11_claude_chan/sprites/claude_chan_walk_showcase_4x.png) | ![Claude 娘 Idle Sprite Sheet](characters/11_claude_chan/sprites/claude_chan_idle_showcase_4x.png) |
 | **GPT 娘** | ![GPT 娘 Walk Sprite Sheet](characters/02_gpt_chan/sprites/gpt_chan_walk_showcase_4x.png) | ![GPT 娘 Idle Sprite Sheet](characters/02_gpt_chan/sprites/gpt_chan_idle_showcase_4x.png) |
+| **豆包娘** | ![豆包娘 Walk Sprite Sheet](characters/07_doubao_chan/sprites/doubao_chan_walk_showcase_4x.png) | ![豆包娘 Idle Sprite Sheet](characters/07_doubao_chan/sprites/doubao_chan_idle_showcase_4x.png) |
 
 ---
 

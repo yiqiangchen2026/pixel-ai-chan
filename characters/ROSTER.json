@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "defaultArchetype": "side_chibi_64",
   "defaultPerspective": "side2",
   "cellSize": 64,
@@ -92,6 +92,37 @@
           "sheet": "sprites/gpt_chan_walk_side2.png",
           "meta": "sprites/gpt_chan_walk_side2.meta.json",
           "previewGif": "sprites/gpt_chan_walk_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 180
+        }
+      }
+    },
+    {
+      "id": "doubao_chan",
+      "code": "07",
+      "dir": "characters/07_doubao_chan",
+      "name": "豆包娘",
+      "enName": "Doubao-chan (Seed)",
+      "brand": "ByteDance Doubao / Seed",
+      "tagline": "紫发高马尾 · 紫罗兰青蓝渐变 · 不对称长袜与厚底运动鞋",
+      "originalAuthor": "ZipZipPipe（胖次狐）",
+      "originalAuthorUrl": "https://space.bilibili.com/4168597",
+      "upstreamSheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98",
+      "license": "CC BY-NC-SA 4.0",
+      "archetype": "side_chibi_64",
+      "perspective": "side2",
+      "animations": {
+        "idle": {
+          "sheet": "sprites/doubao_chan_idle_side2.png",
+          "meta": "sprites/doubao_chan_idle_side2.meta.json",
+          "previewGif": "sprites/doubao_chan_idle_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 220
+        },
+        "walk": {
+          "sheet": "sprites/doubao_chan_walk_side2.png",
+          "meta": "sprites/doubao_chan_walk_side2.meta.json",
+          "previewGif": "sprites/doubao_chan_walk_preview_4x.gif",
           "frames": 4,
           "frameDurationMs": 180
         }

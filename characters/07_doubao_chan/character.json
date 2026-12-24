@@ -1,0 +1,32 @@
+{
+  "id": "doubao_chan",
+  "code": "07",
+  "name": "豆包娘",
+  "enName": "Doubao-chan (Seed)",
+  "brand": "ByteDance Doubao / Seed",
+  "archetype": "side_chibi_64",
+  "perspective": "side2",
+  "cellSize": 64,
+  "recommendedFps": {
+    "walk": 5.55,
+    "idle": 4.5
+  },
+  "palette": {
+    "hairViolet": "#8B6CF6",
+    "hairCyanTip": "#45D0E8",
+    "outfitWhite": "#FFFFFF",
+    "outfitNavy": "#23306B",
+    "accentCyan": "#56D4EC",
+    "eyeViolet": "#7C5CE6",
+    "outline": "#000000"
+  },
+  "attribution": {
+    "originalAuthor": "ZipZipPipe（胖次狐）",
+    "originalAuthorUrl": "https://space.bilibili.com/4168597",
+    "sheetProject": "lmy414/ai-chan-sheets",
+    "sheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98",
+    "workflowProject": "cayden970207/nb3-pixel-character-craft",
+    "workflowUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "license": "CC BY-NC-SA 4.0"
+  }
+}

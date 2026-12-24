@@ -23,6 +23,7 @@
 | `10` | **Gemini 娘**（四角星猫耳） | [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) | [ai-chan-sheets · 设定图/10_Gemini娘](https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98) | **CC BY-NC-SA 4.0**（非商业使用、署名、相同方式共享） |
 | `11` | **Claude 娘**（橘发与菊花纹） | [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) | [ai-chan-sheets · 设定图/11_Claude娘_Anthropic](https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic) | **CC BY-NC-SA 4.0**（非商业使用、署名、相同方式共享） |
 | `02` | **GPT 娘**（白龙娘） | [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) | [ai-chan-sheets · 设定图/02_GPT娘_白龙娘](https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98) | **CC BY-NC-SA 4.0**（非商业使用、署名、相同方式共享） |
+| `07` | **豆包娘**（豆包 Seed 娘 · 紫发高马尾） | [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) | [ai-chan-sheets · 设定图/07_豆包Seed娘](https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98) | **CC BY-NC-SA 4.0**（非商业使用、署名、相同方式共享） |
 
 > 后续新增 Grok 娘、Claude 娘、GPT 娘等角色时，须在本表同步登记对应的原始作者、上游设定图链接与许可边界。
 > 若任何原始权利人认为本仓库内容存在不妥，请提交 Issue，我们将第一时间下架处理。

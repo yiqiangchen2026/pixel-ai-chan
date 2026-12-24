@@ -1,0 +1,11 @@
+# Doubao-chan (Seed) Idle 1x4 (side_chibi_64 / side2, 16:9 2K)
+
+References:
+- Image 1: characters/07_doubao_chan/raw/doubao_chan_ref1.jpg
+- Image 2: mannequins/side_chibi_64/side2/cards/ref2_idle_R_1x4.png
+
+Template: nb3-pixel-character-craft Template S2 (side2 1x4 Idle)
+- Both chunky sneakers firmly planted on the same ground plane across all 4 frames; subtle 1px breathing settle matching ref2_idle_R_1x4.png.
+- Zero hair shimmer lock: pixel-identical head, violet-to-cyan high side ponytail with cyan ring tie, matching violet-purple eyes.
+- Compact ponytail with clean #FF00FF separation between all 4 frames.
+- 192x108 virtual pixel grid, 1px pure black (#000000) outer outline, flat #FF00FF background.
