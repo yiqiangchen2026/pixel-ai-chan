@@ -1,0 +1,32 @@
+{
+  "id": "grok_chan",
+  "code": "09",
+  "name": "Grok 娘",
+  "enName": "Grok-chan",
+  "brand": "xAI Grok",
+  "archetype": "side_chibi_64",
+  "perspective": "side2",
+  "cellSize": 64,
+  "recommendedFps": {
+    "walk": 5.55,
+    "idle": 4.5
+  },
+  "palette": {
+    "hairBlonde": "#F6DFAC",
+    "hairShadow": "#D8AD6C",
+    "outfitBlack": "#232026",
+    "liningWineRed": "#8B1D34",
+    "accentGold": "#E6B84C",
+    "eyeBlue": "#2D8CFF",
+    "outline": "#000000"
+  },
+  "attribution": {
+    "originalAuthor": "ZipZipPipe（胖次狐）",
+    "originalAuthorUrl": "https://space.bilibili.com/4168597",
+    "sheetProject": "lmy414/ai-chan-sheets",
+    "sheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI",
+    "workflowProject": "cayden970207/nb3-pixel-character-craft",
+    "workflowUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "license": "CC BY-NC-SA 4.0"
+  }
+}

@@ -1,0 +1,11 @@
+# Grok-chan Walk 1x4 (side_chibi_64 / side2, 16:9 2K)
+
+References:
+- Image 1: characters/09_grok_chan/raw/grok_chan_ref1.jpg
+- Image 2: mannequins/side_chibi_64/side2/cards/ref2_walk_R_1x4.png
+
+Template: nb3-pixel-character-craft Template S2 (side2 1x4 Walk)
+- Symmetric 1px walk bounce: F1 & F3 UP (+1px), F2 & F4 DOWN (-1px).
+- Zero hair shimmer lock: pixel-identical head, champagne-blonde twin-tails, black gothic crown with gold crescent, bat-wing bows, sapphire-blue eyes.
+- Protruding chubby rounded hands visible outside black gothic sleeves on F1 & F3; clear dark stockings and black Mary Jane strides below high-low wine-red lined skirt.
+- 192x108 virtual pixel grid, 1px pure black (#000000) outer outline, flat #FF00FF background.

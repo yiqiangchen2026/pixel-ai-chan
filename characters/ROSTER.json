@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "defaultArchetype": "side_chibi_64",
   "defaultPerspective": "side2",
   "cellSize": 64,
@@ -123,6 +123,37 @@
           "sheet": "sprites/doubao_chan_walk_side2.png",
           "meta": "sprites/doubao_chan_walk_side2.meta.json",
           "previewGif": "sprites/doubao_chan_walk_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 180
+        }
+      }
+    },
+    {
+      "id": "grok_chan",
+      "code": "09",
+      "dir": "characters/09_grok_chan",
+      "name": "Grok 娘",
+      "enName": "Grok-chan",
+      "brand": "xAI Grok",
+      "tagline": "金发吸血鬼 · 弯月小冠与蝙蝠翼发结 · 宝蓝瞳黑红哥特裙",
+      "originalAuthor": "ZipZipPipe（胖次狐）",
+      "originalAuthorUrl": "https://space.bilibili.com/4168597",
+      "upstreamSheetUrl": "https://github.com/lmy414/ai-chan-sheets/tree/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI",
+      "license": "CC BY-NC-SA 4.0",
+      "archetype": "side_chibi_64",
+      "perspective": "side2",
+      "animations": {
+        "idle": {
+          "sheet": "sprites/grok_chan_idle_side2.png",
+          "meta": "sprites/grok_chan_idle_side2.meta.json",
+          "previewGif": "sprites/grok_chan_idle_preview_4x.gif",
+          "frames": 4,
+          "frameDurationMs": 220
+        },
+        "walk": {
+          "sheet": "sprites/grok_chan_walk_side2.png",
+          "meta": "sprites/grok_chan_walk_side2.meta.json",
+          "previewGif": "sprites/grok_chan_walk_preview_4x.gif",
           "frames": 4,
           "frameDurationMs": 180
         }

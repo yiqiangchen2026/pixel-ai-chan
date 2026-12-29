@@ -1,0 +1,14 @@
+# Grok-chan ref1 (side_chibi_64 / side2, 1:1 1K)
+
+References:
+- Art Style Master: characters/10_gemini_chan/raw/gemini_chan_ref1.jpg
+- Mannequin pose: mannequins/side_chibi_64/side2/cards/ref_pose_idle_R.png
+- Character sheet: lmy414/ai-chan-sheets -> 设定图/09_Grok娘_xAI/便于查看/横版完整设定图_01_三视图_查看用.jpg
+
+Prompt:
+Generate a 1:1 (1K) crisp 2D side-scroller chibi pixel-art character sprite (ref1) for Grok-chan (xAI blonde gothic vampire) facing RIGHT on a 100% flat solid pure magenta (#FF00FF) background.
+- Match gemini_chan_ref1.jpg's exact pixel craftsmanship, 1px pure solid black (#000000) outer outline, ~1.8-head side_chibi_64 proportions, glossy horizontal hair highlight band, porcelain skin, and tiny 1-2px neutral closed dot mouth.
+- Hair & Headgear: light champagne-blonde long wavy high twin-tails (compact for 64x64 cell), pointed elf/vampire ears, black gothic mini crown with pale gold crescent moon, black bows with small black bat-wing ribbon ornaments.
+- Eyes: bright sapphire sky-blue glossy anime eyes with white specular catchlights.
+- Outfit: black gothic vampire dress with wine-red lined pointed stand collar, white lace off-shoulder ruffle, black sleeves with white ruffled cuffs, gold slash-ring waist emblem and gold chains, high-low asymmetric black ruffled skirt showing deep wine-red inner lining, dark sheer stockings with gold garter, black Mary Jane shoes with gold buckles.
+- Strictly charcoal-black / deep wine-red / warm gold / white lace / champagne-blonde / sapphire-blue palette; ZERO pure #FF00FF on the character; ZERO weapons or props.
